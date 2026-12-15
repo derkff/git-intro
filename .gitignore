@@ -1,0 +1,11 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Dec 15 13:10:02 2026
+
+@author: derkf
+"""
+
+\# Python cache files 
+__pycache__/ 
+# Spyder settings 
+.spyproject/
